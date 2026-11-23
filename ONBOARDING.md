@@ -29,8 +29,8 @@ An invitation lapses after a week. A lapsed one is simply sent again: one messag
 
 ## Your first hour
 
-[SOP-COM-001, *New to GitHub: your first hour*](https://github.com/RhebekahStar/ops-standard-operating-procedures-public/blob/main/COM/SOP-COM-001-new-to-github-your-first-hour.md)
-walks it step by step. In short:
+[SOP-COM-001, *New to GitHub: your first hour*](https://github.com/drasticstatic/my-template/blob/main/sop-template/repo/COM/SOP-COM-001-new-to-github-your-first-hour.md)
+(the universal copy, in the public template it comes from) walks it step by step. In short:
 
 1. Your own account. **You type your own password**; nobody else ever sees it.
 2. Two-factor sign-in on: a second step when you sign in, so a password alone is never enough. Keep the recovery codes
@@ -55,12 +55,12 @@ Names of repositories may be public; their contents are not.
 
 Any AI helper is welcome here: Claude, ChatGPT, Grok, Littlebird, any of them. It reads what you can, never more.
 
-- **Simplest:** hand it the page. Open a page here, copy it or download the PDF beside it, and give that to the
+- **Simplest:** hand it the page. Open a page here, copy it or download its PDF where there is one, and give that to the
   helper you already use.
 - **Nothing is set up for you.** No helper has been installed, connected or granted anything in Rhebe's name. If a
   helper is ever connected, it is because its person chose to.
 - **Later, if ever wanted:** a helper can read the reading room for itself through a read-only, short-lived token in
-  your own account ([SOP-IT-002](https://github.com/RhebekahStar/ops-standard-operating-procedures-public/blob/main/IT/SOP-IT-002-reading-room-and-helper-access.md) says how).
+  your own account ([SOP-IT-002](https://github.com/drasticstatic/my-template/blob/main/sop-template/repo/IT/SOP-IT-002-reading-room-and-helper-access.md), the universal copy in the public template it comes from, says how).
 - **Never:** a password, a sign-in code, a recovery code, a bank login, a wallet's seed phrase.
 - **About Littlebird:** Christopher is one of [Littlebird's ambassadors](https://drasticstatic.github.io/littlebird-ambassador-public-preview/),
   which is why it is named here. It is one helper among several, and no page here expects anyone to use it.

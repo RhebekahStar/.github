@@ -11,13 +11,14 @@
 
 ## <img src="https://raw.githubusercontent.com/RhebekahStar/.github/main/profile/assets/icons/sprout.svg" width="24" height="24" alt=""> A place being kept
 
-**RhebekahStar** is a place being kept for Rhebe. It was set up as a gift: a foundation, and nothing more yet.
+**RhebekahStar** is a place being kept for Rhebe. Christopher W ([@drasticstatic](https://github.com/drasticstatic)) set it up
+as a gift, and it is not yet Rhebe's own: nothing here speaks for Rhebe. It is a foundation, and nothing more yet.
 
 What it is for has not been decided, and it will not be decided on these pages. The first step is a conversation.
 Until then this home waits. It asks nothing of Rhebe, and nothing of a visitor.
 
 - <img src="https://raw.githubusercontent.com/RhebekahStar/.github/main/profile/assets/icons/gift.svg" width="16" height="16" alt=""> **A gift, opened at Rhebe's own pace:** [Opening your gift](https://github.com/RhebekahStar/.github/blob/main/OPENING-YOUR-GIFT.md) says what has been given, in plain words, and asks for nothing.
-- <img src="https://raw.githubusercontent.com/RhebekahStar/.github/main/profile/assets/icons/door-open.svg" width="16" height="16" alt=""> **Kept ready:** a private reading room, procedures and proposals, each a page with a PDF beside it. None of them holds anything of Rhebe's yet.
+- <img src="https://raw.githubusercontent.com/RhebekahStar/.github/main/profile/assets/icons/door-open.svg" width="16" height="16" alt=""> **Kept ready:** a private reading room, procedures and proposals. A PDF arrives beside each page once it is on GitHub. None of them holds anything of Rhebe's yet.
 - <img src="https://raw.githubusercontent.com/RhebekahStar/.github/main/profile/assets/icons/key-round.svg" width="16" height="16" alt=""> **No single point of failure:** Rhebe's seat here is an owner's, with a second owner beside it as a spare key.
 
 ## <img src="https://raw.githubusercontent.com/RhebekahStar/.github/main/profile/assets/icons/book-open.svg" width="24" height="24" alt=""> Decks, procedures and proposals
@@ -29,7 +30,7 @@ Until then this home waits. It asks nothing of Rhebe, and nothing of a visitor.
 | <img src="https://raw.githubusercontent.com/RhebekahStar/.github/main/profile/assets/icons/globe.svg" width="16" height="16" alt=""> | [Reading room, for visitors](https://rhebekahstar.github.io/reading-room-public/) | the public front page: only what an owner has listed for visitors, and the door to the members' room |
 | <img src="https://raw.githubusercontent.com/RhebekahStar/.github/main/profile/assets/icons/door-open.svg" width="16" height="16" alt=""> | [Reading room, members](https://github.com/RhebekahStar/reading-room) | everything written for this home, for its owners and the readers they name (a 404 means "not yet", not "broken") |
 | <img src="https://raw.githubusercontent.com/RhebekahStar/.github/main/profile/assets/icons/scroll-text.svg" width="16" height="16" alt=""> | [Procedures](https://github.com/RhebekahStar/ops-standard-operating-procedures-public) | *this is how it is done*: the procedures an owner has listed for visitors |
-| <img src="https://raw.githubusercontent.com/RhebekahStar/.github/main/profile/assets/icons/user-plus.svg" width="16" height="16" alt=""> | [SOP-COM-001, *New to GitHub: your first hour*](https://github.com/RhebekahStar/ops-standard-operating-procedures-public/blob/main/COM/SOP-COM-001-new-to-github-your-first-hour.md) | your own account and password, the invitation, five words, a helper; optional, always |
+| <img src="https://raw.githubusercontent.com/RhebekahStar/.github/main/profile/assets/icons/user-plus.svg" width="16" height="16" alt=""> | [SOP-COM-001, *New to GitHub: your first hour*](https://github.com/drasticstatic/my-template/blob/main/sop-template/repo/COM/SOP-COM-001-new-to-github-your-first-hour.md) | your own account and password, the invitation, five words, a helper; optional, always. The link is the universal copy, in the public template it comes from |
 | <img src="https://raw.githubusercontent.com/RhebekahStar/.github/main/profile/assets/icons/sprout.svg" width="16" height="16" alt=""> | Proposals | *ideas offered, never asked*: private to the owners, read through the reading room |
 | <img src="https://raw.githubusercontent.com/RhebekahStar/.github/main/profile/assets/icons/git-merge.svg" width="16" height="16" alt=""> | [Gitmoji](https://github.com/drasticstatic/my-template/blob/main/GITMOJI.md) | every commit subject starts with one: `:sparkles: feat(scope): what changed` |
 
@@ -38,7 +39,7 @@ Until then this home waits. It asks nothing of Rhebe, and nothing of a visitor.
 | | |
 | --- | --- |
 | <img src="https://raw.githubusercontent.com/RhebekahStar/.github/main/profile/assets/icons/heart.svg" width="16" height="16" alt=""> **Rhebe** | this home is kept for Rhebe, with an owner's seat. What is said here in Rhebe's name is Rhebe's alone to decide |
-| <img src="https://raw.githubusercontent.com/RhebekahStar/.github/main/profile/assets/icons/flask-conical.svg" width="16" height="16" alt=""> **Christopher W** ([@drasticstatic](https://github.com/drasticstatic)) | set this home up as a gift and keeps it, with his helpers Alfred ([Claude Code](https://drasticstatic.github.io/anthropas-argus-alfred-public-preview/)) and [Littlebird](https://drasticstatic.github.io/littlebird-ambassador-public-preview/). He is the second owner: a spare key, so the place never depends on one person |
+| <img src="https://raw.githubusercontent.com/RhebekahStar/.github/main/profile/assets/icons/flask-conical.svg" width="16" height="16" alt=""> **Christopher W** ([@drasticstatic](https://github.com/drasticstatic)) | set this home up as a gift and keeps it, with his helpers Alfred ([Claude Code](https://drasticstatic.github.io/anthropas-argus-alfred-public-preview/)) and [Littlebird](https://drasticstatic.github.io/littlebird-ambassador-public-preview/) (he is one of Littlebird's ambassadors, which is why it is named here). He is the second owner: a spare key, so the place never depends on one person |
 
 ## <img src="https://raw.githubusercontent.com/RhebekahStar/.github/main/profile/assets/icons/building-2.svg" width="24" height="24" alt=""> Repositories
 

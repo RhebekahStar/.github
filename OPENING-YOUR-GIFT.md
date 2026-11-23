@@ -53,7 +53,7 @@ is a shelf kept ready, and none of them holds anything of yours yet.
 | <img src="profile/assets/icons/user-round.svg" width="16" height="16" alt=""> | 1 · [`.github`](https://github.com/RhebekahStar/.github) | **Public.** The front door: the welcome page, this page, and the house rules every folder shares |
 | <img src="profile/assets/icons/globe.svg" width="16" height="16" alt=""> | 2 · [`rhebekahstar.github.io`](https://github.com/RhebekahStar/rhebekahstar.github.io) | **Public.** The address kept for a website. What it is for is yours to say, and nothing has been decided |
 | <img src="profile/assets/icons/sparkles.svg" width="16" height="16" alt=""> | 3 · [`brand-assets`](https://github.com/RhebekahStar/brand-assets) | **Public.** A shelf for a logo, pictures and colours, if you ever want them. None of yours are on it |
-| <img src="profile/assets/icons/door-open.svg" width="16" height="16" alt=""> | 4 · [`reading-room`](https://github.com/RhebekahStar/reading-room) | **Private.** The back room: everything written for you in one place, each page with a PDF beside it |
+| <img src="profile/assets/icons/door-open.svg" width="16" height="16" alt=""> | 4 · [`reading-room`](https://github.com/RhebekahStar/reading-room) | **Private.** The back room: everything written for you in one place. A PDF arrives beside each page once it is on GitHub |
 | <img src="profile/assets/icons/eye.svg" width="16" height="16" alt=""> | 5 · [`reading-room-public`](https://github.com/RhebekahStar/reading-room-public) | **Public.** The front window: only what has been listed for visitors |
 | <img src="profile/assets/icons/scroll-text.svg" width="16" height="16" alt=""> | 6 · [`ops-standard-operating-procedures`](https://github.com/RhebekahStar/ops-standard-operating-procedures) | **Private.** How each thing here is done, step by step, so nobody has to remember it |
 | <img src="profile/assets/icons/file-check.svg" width="16" height="16" alt=""> | 7 · [`ops-standard-operating-procedures-public`](https://github.com/RhebekahStar/ops-standard-operating-procedures-public) | **Public.** The few of those steps that visitors may read |
@@ -103,9 +103,10 @@ flowchart LR
 That's all for one day. If the email has gone stale by the time you open it (GitHub lets an invitation lapse after a
 week), nothing is lost: one message to Christopher and a fresh one is on its way.
 
-When you have an hour, [SOP-COM-001, *New to GitHub: your first hour*](https://github.com/RhebekahStar/ops-standard-operating-procedures-public/blob/main/COM/SOP-COM-001-new-to-github-your-first-hour.md)
+When you have an hour, [SOP-COM-001, *New to GitHub: your first hour*](https://github.com/drasticstatic/my-template/blob/main/sop-template/repo/COM/SOP-COM-001-new-to-github-your-first-hour.md)
 goes on from here, one step at a time: two-factor sign-in, five words, and reading your room in a browser. Nothing in it
-asks you to type a command.
+asks you to type a command. The link opens the universal copy, in the public template it comes from; your reading room
+keeps this home's own copy.
 
 ## <img src="profile/assets/icons/message-circle-question.svg" width="24" height="24" alt=""> What you might be wondering
 
@@ -138,4 +139,4 @@ answer.
 
 ---
 
-<sub>Written for Rhebe by Christopher's lab. Icons: Lucide (ISC). The first-hour procedure this page leads to is [SOP-COM-001](https://github.com/RhebekahStar/ops-standard-operating-procedures-public/blob/main/COM/SOP-COM-001-new-to-github-your-first-hour.md). The same page is on slides: [open the deck](decks/opening-your-gift.marp.pdf) (source: [`decks/opening-your-gift.marp.md`](decks/opening-your-gift.marp.md)), and this page is also a [PDF](OPENING-YOUR-GIFT.pdf).</sub>
+<sub>Written for Rhebe by Christopher's lab. Icons: Lucide (ISC). The first-hour procedure this page leads to is [SOP-COM-001](https://github.com/drasticstatic/my-template/blob/main/sop-template/repo/COM/SOP-COM-001-new-to-github-your-first-hour.md): the universal copy, in the public template it comes from. The same page is on slides: [open the deck](https://github.com/RhebekahStar/.github/blob/main/decks/opening-your-gift.marp.pdf) (source: [`decks/opening-your-gift.marp.md`](https://github.com/RhebekahStar/.github/blob/main/decks/opening-your-gift.marp.md)), and this page is also a [PDF](https://github.com/RhebekahStar/.github/blob/main/OPENING-YOUR-GIFT.pdf).</sub>

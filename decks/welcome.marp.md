@@ -110,7 +110,7 @@ style: |
 
 > <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /> <path d="m9 12 2 2 4-4" /></svg> Nobody needs your password or a sign-in code: not Christopher, not a friend, not a helper. GitHub keeps people's logins and organisation names in one pool, so the login is yours to pick. You still own the place.
 
-<span class="small">Two-factor sign-in comes another day. The full procedure is **SOP-COM-001 "New to GitHub: your first hour"** in the procedures: [https://github.com/RhebekahStar/ops-standard-operating-procedures-public](https://github.com/RhebekahStar/ops-standard-operating-procedures-public).</span>
+<span class="small">Two-factor sign-in comes another day. The full procedure is **SOP-COM-001 "New to GitHub: your first hour"**: [the universal copy](https://github.com/drasticstatic/my-template/blob/main/sop-template/repo/COM/SOP-COM-001-new-to-github-your-first-hour.md), in the public template it comes from.</span>
 
 ---
 
@@ -136,7 +136,7 @@ style: |
 4. <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" /> <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3" /> <path d="M12 17h.01" /></svg> **Asks**: none. *"Not now"* is a complete answer, and so is silence.
 5. <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8" /> <path d="m21 21-4.34-4.34" /></svg> **Sources, and what could not be confirmed**: folded away, never hidden.
 
-Each proposal is a **PDF for your eyes** and the **markdown it was made from** for your helper's. Start with **000 Start here** in [https://github.com/RhebekahStar/proposals](https://github.com/RhebekahStar/proposals).
+Each proposal is a page in **markdown**, for your eyes and your helper's. A **PDF** arrives beside it once it is on GitHub. Start with **000 Start here** in [https://github.com/RhebekahStar/proposals](https://github.com/RhebekahStar/proposals).
 
 ---
 
@@ -144,7 +144,7 @@ Each proposal is a **PDF for your eyes** and the **markdown it was made from** f
 
 - <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 12h-5" /> <path d="M15 8h-5" /> <path d="M19 17V5a2 2 0 0 0-2-2H4" /> <path d="M8 21h12a2 2 0 0 0 2-2v-1a1 1 0 0 0-1-1H11a1 1 0 0 0-1 1v1a2 2 0 1 1-4 0V5a2 2 0 1 0-4 0v2a1 1 0 0 0 1 1h3" /></svg> Named `SOP-<Department>-<ID>-<name>`: `SOP-OPS-001` is the first operations procedure.
 - <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z" /> <path d="m9 12 2 2 4-4" /></svg> A **draft** until an owner tags an approved version; the tag is the approval.
-- <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h20" /> <path d="M21 3v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V3" /> <path d="m7 21 5-5 5 5" /></svg> Each one opens with a badge row in **this home's fuchsia**, puts an icon beside each idea and a diagram where a picture explains the mechanism, and is also a PDF.
+- <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h20" /> <path d="M21 3v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V3" /> <path d="m7 21 5-5 5 5" /></svg> Each one opens with a badge row in **this home's fuchsia**, puts an icon beside each idea and a diagram where a picture explains the mechanism. A PDF arrives beside it once it is on GitHub.
 
 | Start with | Says |
 |---|---|
@@ -152,16 +152,16 @@ Each proposal is a **PDF for your eyes** and the **markdown it was made from** f
 | SOP-OPS-001 | how a change travels (stop 6, in full) |
 | SOP-GOV-002 | how GitHub collaboration works here: teams, issues, pull requests, Pages |
 
-<span class="small">The procedures visitors may read: [https://github.com/RhebekahStar/ops-standard-operating-procedures-public](https://github.com/RhebekahStar/ops-standard-operating-procedures-public).</span>
+<span class="small">Members read these in the reading room. The public copy shows the ones an owner has listed for visitors, once any is listed: [https://github.com/RhebekahStar/ops-standard-operating-procedures-public](https://github.com/RhebekahStar/ops-standard-operating-procedures-public).</span>
 
 ---
 
 # <span class="stop">5</span> The reading room, and your helper
 
-- <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 4h3a2 2 0 0 1 2 2v14" /> <path d="M2 20h3" /> <path d="M13 20h9" /> <path d="M10 12v.01" /> <path d="M13 4.562v16.157a1 1 0 0 1-1.242.97L5 20V5.562a2 2 0 0 1 1.515-1.94l4-1A2 2 0 0 1 13 4.561Z" /></svg> The reading room gathers what members read: proposals, procedures and decks, each a page and a PDF. Open [https://github.com/RhebekahStar/reading-room](https://github.com/RhebekahStar/reading-room) while signed in.
+- <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 4h3a2 2 0 0 1 2 2v14" /> <path d="M2 20h3" /> <path d="M13 20h9" /> <path d="M10 12v.01" /> <path d="M13 4.562v16.157a1 1 0 0 1-1.242.97L5 20V5.562a2 2 0 0 1 1.515-1.94l4-1A2 2 0 0 1 13 4.561Z" /></svg> The reading room gathers what members read: proposals, procedures and decks. A PDF arrives beside each page once it is on GitHub. Open [https://github.com/RhebekahStar/reading-room](https://github.com/RhebekahStar/reading-room) while signed in.
 - <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3" /> <path d="M12 9v4" /> <path d="M12 17h.01" /></svg> A **404** there means "not yet in the readers team" or "signed out", not "broken": ask Christopher.
 - <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" /> <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20" /> <path d="M2 12h20" /></svg> What is ready for visitors also appears in the **public room**, which links back to this one.
-- <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 8V4H8" /> <rect width="16" height="12" x="4" y="8" rx="2" /> <path d="M2 14h2" /> <path d="M20 14h2" /> <path d="M15 13v2" /> <path d="M9 13v2" /></svg> **Your helper** reads what you hand it: the page, or the PDF beside it. Nothing has been installed or connected for you, and nothing needs to be.
+- <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 8V4H8" /> <rect width="16" height="12" x="4" y="8" rx="2" /> <path d="M2 14h2" /> <path d="M20 14h2" /> <path d="M15 13v2" /> <path d="M9 13v2" /></svg> **Your helper** reads what you hand it: the page, or its PDF where there is one. Nothing has been installed or connected for you, and nothing needs to be.
 
 > A good first question for your helper: *"Read this page and tell me, in five lines, what it says. Don't change anything."*
 
@@ -209,7 +209,7 @@ Each proposal is a **PDF for your eyes** and the **markdown it was made from** f
 
 | You are… | Open |
 |---|---|
-| <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /> <circle cx="9" cy="7" r="4" /> <line x1="19" x2="19" y1="8" y2="14" /> <line x1="22" x2="16" y1="11" y2="11" /></svg> brand new to GitHub | **SOP-COM-001** in [https://github.com/RhebekahStar/ops-standard-operating-procedures-public](https://github.com/RhebekahStar/ops-standard-operating-procedures-public) |
+| <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /> <circle cx="9" cy="7" r="4" /> <line x1="19" x2="19" y1="8" y2="14" /> <line x1="22" x2="16" y1="11" y2="11" /></svg> brand new to GitHub | **OPENING-YOUR-GIFT.md** at [https://github.com/RhebekahStar/.github](https://github.com/RhebekahStar/.github), then **SOP-COM-001** ([the universal copy](https://github.com/drasticstatic/my-template/blob/main/sop-template/repo/COM/SOP-COM-001-new-to-github-your-first-hour.md), in the public template it comes from) |
 | <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="5" /> <path d="M20 21a8 8 0 0 0-16 0" /></svg> a member with an account | **000 Start here** in [https://github.com/RhebekahStar/proposals](https://github.com/RhebekahStar/proposals) |
 | <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 4h3a2 2 0 0 1 2 2v14" /> <path d="M2 20h3" /> <path d="M13 20h9" /> <path d="M10 12v.01" /> <path d="M13 4.562v16.157a1 1 0 0 1-1.242.97L5 20V5.562a2 2 0 0 1 1.515-1.94l4-1A2 2 0 0 1 13 4.561Z" /></svg> looking for what to read | the reading room: [https://github.com/RhebekahStar/reading-room](https://github.com/RhebekahStar/reading-room) |
 | <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 8V4H8" /> <rect width="16" height="12" x="4" y="8" rx="2" /> <path d="M2 14h2" /> <path d="M20 14h2" /> <path d="M15 13v2" /> <path d="M9 13v2" /></svg> an AI helper | the repository's `README.md`, then **SOP-OPS-002** (helpers open pull requests; people merge) |
