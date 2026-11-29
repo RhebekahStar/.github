@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/RhebekahStar/.github/blob/main/OPENING-YOUR-GIFT.md"><img alt="Opening your gift" src="https://img.shields.io/badge/opening-your_gift-c026d3?style=flat-square"></a>
-  <img alt="Status: a place being kept" src="https://img.shields.io/badge/status-a_place_being_kept-701a75?style=flat-square">
+  <img alt="Status: a ride is on its way" src="https://img.shields.io/badge/status-a_ride_is_on_its_way-701a75?style=flat-square">
   <img alt="Set up on 2026-11-23" src="https://img.shields.io/badge/set_up-2026--11--23-a21caf?style=flat-square">
   <img alt="For Rhebe" src="https://img.shields.io/badge/for-Rhebe-64748b?style=flat-square">
 </p>
@@ -14,8 +14,10 @@
 **RhebekahStar** is a place being kept for Rhebe. Christopher W ([@drasticstatic](https://github.com/drasticstatic)) set it up
 as a gift, and it is not yet Rhebe's own: nothing here speaks for Rhebe. It is a foundation, and nothing more yet.
 
-What it is for has not been decided, and it will not be decided on these pages. The first step is a conversation.
-Until then this home waits. It asks nothing of Rhebe, and nothing of a visitor.
+The first conversation has happened, and a ride is on its way: a silver car, a night road, and room for silence.
+A [preview](https://drasticstatic.github.io/rhebekahstar-preview/) is being built in the open by Christopher W. It is
+a draft from that one conversation, it is not yet Rhebe's, and Rhebe decides what stays. This home still asks nothing
+of Rhebe, and nothing of a visitor.
 
 - <img src="https://raw.githubusercontent.com/RhebekahStar/.github/main/profile/assets/icons/gift.svg" width="16" height="16" alt=""> **A gift, opened at Rhebe's own pace:** [Opening your gift](https://github.com/RhebekahStar/.github/blob/main/OPENING-YOUR-GIFT.md) says what has been given, in plain words, and asks for nothing.
 - <img src="https://raw.githubusercontent.com/RhebekahStar/.github/main/profile/assets/icons/door-open.svg" width="16" height="16" alt=""> **Kept ready:** a private reading room, procedures and proposals. A PDF arrives beside each page once it is on GitHub. None of them holds anything of Rhebe's yet.
@@ -46,7 +48,7 @@ Until then this home waits. It asks nothing of Rhebe, and nothing of a visitor.
 | Repository | What it holds |
 | --- | --- |
 | [.github](https://github.com/RhebekahStar/.github) | this profile, the decks in `decks/`, and the defaults every repository here shares |
-| [rhebekahstar.github.io](https://github.com/RhebekahStar/rhebekahstar.github.io) | the address kept for a website. What it is for has not been decided |
+| [rhebekahstar.github.io](https://github.com/RhebekahStar/rhebekahstar.github.io) | the address kept for a website. [It says a ride is on its way](https://rhebekahstar.github.io/), and nothing more until Rhebe says so |
 | [brand-assets](https://github.com/RhebekahStar/brand-assets) | a shelf kept for a logo, pictures and colours, and a page on who may use them. It holds none of Rhebe's yet |
 | [reading-room-public](https://github.com/RhebekahStar/reading-room-public) | the reading room's public front page, and only the pages listed for visitors (copied in by a sync, never edited by hand) |
 | [ops-standard-operating-procedures-public](https://github.com/RhebekahStar/ops-standard-operating-procedures-public) | the procedures listed for visitors (copied in by a sync, never edited by hand) |
