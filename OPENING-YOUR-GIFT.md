@@ -19,7 +19,7 @@
 1. <img src="profile/assets/icons/gift.svg" width="16" height="16" alt=""> **A place is being kept for you on the internet, with the name RhebekahStar on its door.** It lives on a site called GitHub. It is a gift. Since your call of 28 November it holds first drafts, and a website in preview: the Hitchhiker ride.
 2. <img src="profile/assets/icons/hand-heart.svg" width="16" height="16" alt=""> **You owe nothing and you don't have to learn anything.** If this sits untouched for a year, it waits.
 3. <img src="profile/assets/icons/message-square.svg" width="16" height="16" alt=""> **The first step was a conversation, and it has happened.** What was made from it is a draft. What stays is yours to say, and nothing is decided without you.
-4. <img src="profile/assets/icons/footprints.svg" width="16" height="16" alt=""> **Stepping inside takes about ten minutes, if you ever want to:** open the invitation email from GitHub, make an account with a password only you type, set up two-factor sign-in when GitHub asks, and join.
+4. <img src="profile/assets/icons/footprints.svg" width="16" height="16" alt=""> **Stepping inside takes about ten minutes, if you ever want to:** open the invitation email from GitHub, make an account with a password only you type, tick two boxes that keep your email address private, set up two-factor sign-in when GitHub asks, and join.
 5. <img src="profile/assets/icons/lock.svg" width="16" height="16" alt=""> **Your password is only yours.** Nobody who is really helping you will ever ask for it, or for a code sent to your phone. Not Christopher, not any helper.
 
 ## <img src="profile/assets/icons/book-open.svg" width="24" height="24" alt=""> What GitHub is, in plain words
@@ -84,7 +84,8 @@ None of this is needed. The steps are here for the day you feel like stepping in
 flowchart LR
   A["Read this page"] --> B["Open the invitation<br/>email from GitHub"]
   B --> C["Make an account<br/>(a password only you type)"]
-  C --> T["Two-factor sign-in<br/>(GitHub asks once)"]
+  C --> P["Keep your email private<br/>(two boxes in Settings)"]
+  P --> T["Two-factor sign-in<br/>(GitHub asks once)"]
   T --> D["Join"]
   D --> E["Stop. That's all."]
   E -. "another day" .-> F["The first hour<br/>(SOP-COM-001)"]
@@ -94,8 +95,9 @@ flowchart LR
 2. **Make an account, with a password only you type.** Use your own email address. Nobody else types the password, sees it or keeps it. *You should see:* a box asking for a username.
 3. **Choose a login name of your own.** Not `RhebekahStar`: the note below says why. It's public and it lasts, so your first name and something you like works well. *You should see:* a puzzle, or a code sent to your email.
 4. **Enter the code,** and choose the **Free** plan if GitHub asks. *You should see:* a nearly empty page, with a little patterned picture at the top right.
-5. **Set up two-factor sign-in.** Go back to the email and press its button once more. This home asks two-factor sign-in of everyone who holds a key, so a password alone is never enough, and GitHub walks you through it: most simply an authenticator app on your phone. It also gives you recovery codes. Keep them somewhere safe; they are yours alone. This step adds a few minutes. *You should see:* a button to join.
-6. **Join.** Press it. *You should see:* the `RhebekahStar` page, and its name under your profile.
+5. **Keep your email address private.** Five of this home's shelves are public, and every change saved on GitHub carries the email address of whoever made it, for anyone to read. GitHub can put a stand-in address there instead. Press the little picture at the top right, then **Settings**, then **Emails**, and tick both **Keep my email addresses private** and **Block command line pushes that expose my email**. Do this before you change anything; it may already be ticked. *You should see:* both boxes ticked. Under the first, GitHub names the stand-in address, which ends in `users.noreply.github.com`.
+6. **Set up two-factor sign-in.** Go back to the email and press its button once more. This home asks two-factor sign-in of everyone who holds a key, so a password alone is never enough, and GitHub walks you through it: most simply an authenticator app on your phone. It also gives you recovery codes. Keep them somewhere safe; they are yours alone. This step adds a few minutes. *You should see:* a button to join.
+7. **Join.** Press it. *You should see:* the `RhebekahStar` page, and its name under your profile.
 
 > [!NOTE]
 > **The name RhebekahStar is on the organisation's door.** GitHub keeps people's login names and organisation names in
@@ -117,6 +119,7 @@ keeps this home's own copy.
 | <img src="profile/assets/icons/wrench.svg" width="16" height="16" alt=""> | Can I break it? | Reading can't break anything. A change waits for a person to accept it, and an accepted change can be taken back. |
 | <img src="profile/assets/icons/key-round.svg" width="16" height="16" alt=""> | Is it really mine? | You're an owner, so you see everything and decide who else can. The second owner is a spare key, not a landlord. |
 | <img src="profile/assets/icons/log-in.svg" width="16" height="16" alt=""> | Why isn't my login RhebekahStar? | That name is the organisation's, and GitHub won't give one name to both an organisation and a person. Your login is only how you sign in. The place is still yours. |
+| <img src="profile/assets/icons/eye.svg" width="16" height="16" alt=""> | Can people see my email address? | Not once the two boxes in step 5 are ticked: GitHub then signs your changes with a stand-in address. Your login name can be seen, and so can a change you make on a public shelf. Your email address, your password and your sign-in codes cannot |
 | <img src="profile/assets/icons/shapes.svg" width="16" height="16" alt=""> | Why is everything a draft? | On purpose. A place should sound like the person it is for, so every page waits for your read, and nothing is said in your name. |
 | <img src="profile/assets/icons/user-round.svg" width="16" height="16" alt=""> | Do I need to learn to code? | No. Most of it is pages you read. To ask for a change, send a message to Christopher. |
 | <img src="profile/assets/icons/history.svg" width="16" height="16" alt=""> | What if I never open it? | It waits. Nothing expires because you didn't look, and nobody will mind. |
