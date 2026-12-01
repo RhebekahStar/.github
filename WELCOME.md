@@ -21,7 +21,7 @@
 
 ## <img src="profile/assets/icons/compass.svg" width="24" height="24" alt=""> TL;DR
 
-1. <img src="profile/assets/icons/sparkles.svg" width="16" height="16" alt=""> **A ride has been built.** The picture Rhebe gave, a hitchhiker, a silver car and the Milky Way, is now a website. A preview is at <https://drasticstatic.github.io/rhebekahstar-preview/> once Christopher has put it up.
+1. <img src="profile/assets/icons/sparkles.svg" width="16" height="16" alt=""> **A ride has been built.** The picture Rhebe gave, a hitchhiker, a silver car and the Milky Way, is now a website. A preview is at <https://drasticstatic.github.io/rhebekahstar-preview/>.
 2. <img src="profile/assets/icons/book-open.svg" width="16" height="16" alt=""> **Every shelf of this home now holds a first draft.** Each one says it is a draft, and each is Rhebe's to keep, change or strike.
 3. <img src="profile/assets/icons/lock.svg" width="16" height="16" alt=""> **Nothing is public in Rhebe's name.** Rhebe's own address shows nothing until Rhebe says so.
 4. <img src="profile/assets/icons/hand-heart.svg" width="16" height="16" alt=""> **Five things would help, only if Rhebe would like:** a look at the preview, photographs, one held note, a link to the wish list, and a word on the open questions.
@@ -29,7 +29,7 @@
 
 ## <img src="profile/assets/icons/map.svg" width="24" height="24" alt=""> What exists, and where
 
-This is how things stand on 29 November 2026.
+This is how things stand on 30 November 2026.
 
 | | What | Where it is | How it stands |
 |---|---|---|---|
@@ -54,7 +54,7 @@ This is how things stand on 29 November 2026.
 
 None of these is needed. Each is here for the day Rhebe feels like it.
 
-1. <img src="profile/assets/icons/eye.svg" width="16" height="16" alt=""> **Look at the preview.** It is at <https://drasticstatic.github.io/rhebekahstar-preview/> once Christopher has put it up. Until then he can show it on a call. Anything that is not right changes with one message.
+1. <img src="profile/assets/icons/eye.svg" width="16" height="16" alt=""> **Look at the preview.** It is at <https://drasticstatic.github.io/rhebekahstar-preview/>. Anything that is not right changes with one message.
 2. <img src="profile/assets/icons/heart.svg" width="16" height="16" alt=""> **Send photographs for the site,** and, if Rhebe wishes, one of the star on the forehead. Any way Rhebe already sends things to Christopher will do. The `photos` shelf in `brand-assets` says what helps: who took the picture, and Rhebe's yes to showing it.
 3. <img src="profile/assets/icons/bell.svg" width="16" height="16" alt=""> **Record one held note.** Rhebe holds one note for a few seconds and records it on a phone. That note becomes the note the whole site is tuned to: every star, and the tone in the quiet room. Until then the site makes a tone of its own, and no recording of Rhebe is on it.
 4. <img src="profile/assets/icons/gift.svg" width="16" height="16" alt=""> **Send the link to the Fishpond wish list,** when it is ready. The site shows a short teaser for now: flowers and roses, books, soaps, skincare, or the guest's own idea. It shows no link.
@@ -71,7 +71,8 @@ None of these is needed. Each is here for the day Rhebe feels like it.
 ## <img src="profile/assets/icons/footprints.svg" width="24" height="24" alt=""> If Rhebe wants to step inside
 
 [Opening your gift](OPENING-YOUR-GIFT.md) is the plain page on what GitHub is and the first ten minutes. It was
-written on 23 November, before the conversation, so it speaks of empty shelves. This page is the newer one.
+written on 23 November, before the conversation, so it speaks of empty shelves. This page is the newer one. The two decks in [`decks/`](decks/) were brought up
+to date on 30 November and say the same as this page.
 
 ---
 

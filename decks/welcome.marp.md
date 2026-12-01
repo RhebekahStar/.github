@@ -42,7 +42,8 @@ style: |
 
 <!--
   RhebekahStar's welcome, filled from my-template/decks-template/welcome.marp.md (2026-11-01 redesign) in the fuchsia
-  family (c026d3, 701a75, a21caf, fae8ff), then read once and reworded for a home that is empty on purpose. Public
+  family (c026d3, 701a75, a21caf, fae8ff), then read once and reworded for this home. Brought up to
+  date on 2026-11-30, now that its shelves hold first drafts. Public
   (RhebekahStar/.github/decks). The gift itself is on its own slides, decks/opening-your-gift.marp.md; nothing here
   asks anything of anyone. Render: my-template/decks-template/README.md.
 -->
@@ -56,7 +57,7 @@ style: |
 
 ## A place being kept: seven short stops, for the day they are wanted
 
-<span class="small">A gift, and a foundation. This home waits, with nothing asked of anyone. Every slide points at a real page; the deck only shows the order to open them in. Nothing here asks you to type a command.</span>
+<span class="small">A gift. Since the conversation of 28 November 2026 its shelves hold first drafts, and a ride has been built. Nothing is asked of anyone. Every slide points at a real page; the deck only shows the order to open them in. Nothing here asks you to type a command.</span>
 
 <div class="rail"><span class="s1"></span><span class="s2"></span><span class="s3"></span><span class="s4"></span></div>
 
@@ -64,12 +65,25 @@ style: |
 
 # <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z" /> <path d="M20 3v4" /> <path d="M22 5h-4" /> <path d="M4 17v2" /> <path d="M5 18H3" /></svg> A place being kept
 
-- <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" /></svg> **A gift, with a name on the door.** RhebekahStar is a home on GitHub kept for Rhebe: a foundation, and nothing more yet.
-- <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 4h3a2 2 0 0 1 2 2v14" /> <path d="M2 20h3" /> <path d="M13 20h9" /> <path d="M10 12v.01" /> <path d="M13 4.562v16.157a1 1 0 0 1-1.242.97L5 20V5.562a2 2 0 0 1 1.515-1.94l4-1A2 2 0 0 1 13 4.561Z" /></svg> **Empty on purpose.** No page here speaks for Rhebe. What this place is for gets decided in a conversation, not on a slide.
+- <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" /></svg> **A gift, with a name on the door.** RhebekahStar is a home on GitHub kept for Rhebe. Since the conversation of 28 November 2026 it holds a first thing: the Hitchhiker ride, a website in preview.
+- <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 4h3a2 2 0 0 1 2 2v14" /> <path d="M2 20h3" /> <path d="M13 20h9" /> <path d="M10 12v.01" /> <path d="M13 4.562v16.157a1 1 0 0 1-1.242.97L5 20V5.562a2 2 0 0 1 1.515-1.94l4-1A2 2 0 0 1 13 4.561Z" /></svg> **First drafts, and nothing in Rhebe's name.** Every shelf now holds a draft, and each says it is one. No page speaks for Rhebe, and none goes public without Rhebe's word.
 - <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.586 17.414A2 2 0 0 0 2 18.828V21a1 1 0 0 0 1 1h3a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h1a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h.172a2 2 0 0 0 1.414-.586l.814-.814a6.5 6.5 0 1 0-4-4z" /> <circle cx="16.5" cy="7.5" r=".5" fill="currentColor" /></svg> **An owner's seat, and a spare key.** Christopher is the second owner, so the place never depends on one person.
 - <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z" /> <path d="M20 3v4" /> <path d="M22 5h-4" /> <path d="M4 17v2" /> <path d="M5 18H3" /></svg> **Nothing to do today.** Asking for anything is still one message to Christopher. The stops below are for whenever the day comes, if it does.
 
 <div class="rail"><span class="s1"></span><span class="s2"></span><span class="s3"></span><span class="s4"></span></div>
+
+---
+
+# <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z" /> <path d="M20 3v4" /> <path d="M22 5h-4" /> <path d="M4 17v2" /> <path d="M5 18H3" /></svg> What is here now
+
+| | What | How it stands |
+|---|---|---|
+| <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="19" r="3" /> <path d="M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15" /> <circle cx="18" cy="5" r="3" /></svg> | **The ride, in preview:** [drasticstatic.github.io/rhebekahstar-preview](https://drasticstatic.github.io/rhebekahstar-preview/) | the whole site as a draft, under Christopher's account. It says at the top who set it up, and search engines are asked not to list it |
+| <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" /> <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20" /> <path d="M2 12h20" /></svg> | **Rhebe's own address,** `rhebekahstar.github.io` | nothing is there until Rhebe says so. First comes one holding page: "A ride is on its way." |
+| <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 4h3a2 2 0 0 1 2 2v14" /> <path d="M2 20h3" /> <path d="M13 20h9" /> <path d="M10 12v.01" /> <path d="M13 4.562v16.157a1 1 0 0 1-1.242.97L5 20V5.562a2 2 0 0 1 1.515-1.94l4-1A2 2 0 0 1 13 4.561Z" /></svg> | **The shelves** | a first offer of a look, how a ride goes in plain words, four procedures and three draft statements. Each says it is a draft |
+| <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 20h10" /> <path d="M10 20c5.5-2.5.8-6.4 3-10" /> <path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z" /> <path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z" /></svg> | **One proposal,** RBS-P-001, *The Hitchhiker ride* | what is on the preview, and the questions still open. Each takes a yes, a no or a few words |
+
+<span class="small">Most shelves are still on Christopher's computer, ready, and go up on Rhebe's yes. **WELCOME.md** in this home's `.github` is the newest page: what exists, where, and five small invitations.</span>
 
 ---
 
@@ -136,7 +150,7 @@ style: |
 4. <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" /> <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3" /> <path d="M12 17h.01" /></svg> **Asks**: none. *"Not now"* is a complete answer, and so is silence.
 5. <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8" /> <path d="m21 21-4.34-4.34" /></svg> **Sources, and what could not be confirmed**: folded away, never hidden.
 
-Each proposal is a page in **markdown**, for your eyes and your helper's. A **PDF** arrives beside it once it is on GitHub. Start with **000 Start here** in [https://github.com/RhebekahStar/proposals](https://github.com/RhebekahStar/proposals).
+Each proposal is a page in **markdown**, for your eyes and your helper's. A **PDF** arrives beside it once it is on GitHub. Start with **000 Start here** in [https://github.com/RhebekahStar/proposals](https://github.com/RhebekahStar/proposals). One idea is offered there now: **RBS-P-001**, *The Hitchhiker ride*.
 
 ---
 
@@ -151,6 +165,7 @@ Each proposal is a page in **markdown**, for your eyes and your helper's. A **PD
 | SOP-COM-001 | your first hour (stop 1, in full) |
 | SOP-OPS-001 | how a change travels (stop 6, in full) |
 | SOP-GOV-002 | how GitHub collaboration works here: teams, issues, pull requests, Pages |
+| SOP-OPS-100 to 103 | drafts on how the sessions run, written down from the conversation |
 
 <span class="small">Members read these in the reading room. The public copy shows the ones an owner has listed for visitors, once any is listed: [https://github.com/RhebekahStar/ops-standard-operating-procedures-public](https://github.com/RhebekahStar/ops-standard-operating-procedures-public).</span>
 
@@ -158,7 +173,7 @@ Each proposal is a page in **markdown**, for your eyes and your helper's. A **PD
 
 # <span class="stop">5</span> The reading room, and your helper
 
-- <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 4h3a2 2 0 0 1 2 2v14" /> <path d="M2 20h3" /> <path d="M13 20h9" /> <path d="M10 12v.01" /> <path d="M13 4.562v16.157a1 1 0 0 1-1.242.97L5 20V5.562a2 2 0 0 1 1.515-1.94l4-1A2 2 0 0 1 13 4.561Z" /></svg> The reading room gathers what members read: proposals, procedures and decks. A PDF arrives beside each page once it is on GitHub. Open [https://github.com/RhebekahStar/reading-room](https://github.com/RhebekahStar/reading-room) while signed in.
+- <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 4h3a2 2 0 0 1 2 2v14" /> <path d="M2 20h3" /> <path d="M13 20h9" /> <path d="M10 12v.01" /> <path d="M13 4.562v16.157a1 1 0 0 1-1.242.97L5 20V5.562a2 2 0 0 1 1.515-1.94l4-1A2 2 0 0 1 13 4.561Z" /></svg> The reading room gathers what members read: proposals, procedures and decks. New there: how a ride goes, in plain words, and the questions still open. A PDF arrives beside each page once it is on GitHub. Open [https://github.com/RhebekahStar/reading-room](https://github.com/RhebekahStar/reading-room) while signed in.
 - <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3" /> <path d="M12 9v4" /> <path d="M12 17h.01" /></svg> A **404** there means "not yet in the readers team" or "signed out", not "broken": ask Christopher.
 - <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" /> <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20" /> <path d="M2 12h20" /></svg> What is ready for visitors also appears in the **public room**, which links back to this one.
 - <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 8V4H8" /> <rect width="16" height="12" x="4" y="8" rx="2" /> <path d="M2 14h2" /> <path d="M20 14h2" /> <path d="M15 13v2" /> <path d="M9 13v2" /></svg> **Your helper** reads what you hand it: the page, or its PDF where there is one. Nothing has been installed or connected for you, and nothing needs to be.
@@ -209,6 +224,7 @@ Each proposal is a page in **markdown**, for your eyes and your helper's. A **PD
 
 | You are… | Open |
 |---|---|
+| <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z" /> <path d="M20 3v4" /> <path d="M22 5h-4" /> <path d="M4 17v2" /> <path d="M5 18H3" /></svg> Rhebe, any day | **WELCOME.md** at [https://github.com/RhebekahStar/.github](https://github.com/RhebekahStar/.github): what is here now, and five small invitations |
 | <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /> <circle cx="9" cy="7" r="4" /> <line x1="19" x2="19" y1="8" y2="14" /> <line x1="22" x2="16" y1="11" y2="11" /></svg> brand new to GitHub | **OPENING-YOUR-GIFT.md** at [https://github.com/RhebekahStar/.github](https://github.com/RhebekahStar/.github), then **SOP-COM-001** ([the universal copy](https://github.com/drasticstatic/my-template/blob/main/sop-template/repo/COM/SOP-COM-001-new-to-github-your-first-hour.md), in the public template it comes from) |
 | <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="5" /> <path d="M20 21a8 8 0 0 0-16 0" /></svg> a member with an account | **000 Start here** in [https://github.com/RhebekahStar/proposals](https://github.com/RhebekahStar/proposals) |
 | <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 4h3a2 2 0 0 1 2 2v14" /> <path d="M2 20h3" /> <path d="M13 20h9" /> <path d="M10 12v.01" /> <path d="M13 4.562v16.157a1 1 0 0 1-1.242.97L5 20V5.562a2 2 0 0 1 1.515-1.94l4-1A2 2 0 0 1 13 4.561Z" /></svg> looking for what to read | the reading room: [https://github.com/RhebekahStar/reading-room](https://github.com/RhebekahStar/reading-room) |

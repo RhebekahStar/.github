@@ -9,7 +9,7 @@
 
 ![Holds](https://img.shields.io/badge/Holds-profile_·_decks_·_defaults-c026d3?style=flat-square)
 [![Licence](https://img.shields.io/badge/Licence-MIT_·_CC_BY--SA-701a75?style=flat-square)](./LICENSE)
-![Changed](https://img.shields.io/badge/Changed-2026--11--29-a21caf?style=flat-square)
+![Changed](https://img.shields.io/badge/Changed-2026--11--30-a21caf?style=flat-square)
 ![For](https://img.shields.io/badge/For-Everyone_who_arrives-64748b?style=flat-square)
 
 <img src="assets/icons/map-pin.svg" width="16" height="16" alt=""> **You are here:** RhebekahStar › `.github` · public · `main` is the working branch
@@ -34,6 +34,19 @@
 | <img src="assets/icons/git-pull-request.svg" width="16" height="16" alt=""> | [`CONTRIBUTING.md`](CONTRIBUTING.md) | the default contributing guide for repositories here that have none of their own |
 | <img src="assets/icons/shield-check.svg" width="16" height="16" alt=""> | [`SECURITY.md`](SECURITY.md) | how to report a security problem |
 | <img src="assets/icons/tags.svg" width="16" height="16" alt=""> | [`TRADEMARKS.md`](TRADEMARKS.md), [`LICENSE`](LICENSE), [`LICENSE-CONTENT`](LICENSE-CONTENT) | code is MIT; written content is CC BY-SA 4.0; the name on the door belongs to the person it is kept for |
+
+**To render a deck again** after changing its `.marp.md`, use the command in my-template's
+[`decks-template/README.md`](https://github.com/drasticstatic/my-template/blob/main/decks-template/README.md#render-it).
+From `decks/`, with Marp installed and Chrome named:
+
+```sh
+export CHROME_PATH="/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
+marp --no-stdin --html --allow-local-files welcome.marp.md -o welcome.marp.html
+marp --no-stdin --html --allow-local-files welcome.marp.md --pdf -o welcome.marp.pdf
+```
+
+Look at the PDF pages before committing, and commit the three files of a deck together. This repository has no
+render workflow, so a changed deck is rendered by hand.
 
 The first conversation has happened, and the shelves of this home now hold first drafts. Each says it is a draft.
 None of it is Rhebe's own until Rhebe says so, and nothing is public in Rhebe's name.
