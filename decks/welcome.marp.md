@@ -43,7 +43,7 @@ style: |
 <!--
   RhebekahStar's welcome, filled from my-template/decks-template/welcome.marp.md (2026-11-01 redesign) in the fuchsia
   family (c026d3, 701a75, a21caf, fae8ff), then read once and reworded for this home. Brought up to
-  date on 2026-11-30, now that its shelves hold first drafts. Public
+  date on 2026-11-30, now that its shelves hold first drafts, and on 2026-12-01 for two-factor sign-in. Public
   (RhebekahStar/.github/decks). The gift itself is on its own slides, decks/opening-your-gift.marp.md; nothing here
   asks anything of anyone. Render: my-template/decks-template/README.md.
 -->
@@ -83,7 +83,7 @@ style: |
 | <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 4h3a2 2 0 0 1 2 2v14" /> <path d="M2 20h3" /> <path d="M13 20h9" /> <path d="M10 12v.01" /> <path d="M13 4.562v16.157a1 1 0 0 1-1.242.97L5 20V5.562a2 2 0 0 1 1.515-1.94l4-1A2 2 0 0 1 13 4.561Z" /></svg> | **The shelves** | a first offer of a look, how a ride goes in plain words, four procedures and three draft statements. Each says it is a draft |
 | <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 20h10" /> <path d="M10 20c5.5-2.5.8-6.4 3-10" /> <path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z" /> <path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z" /></svg> | **One proposal,** RBS-P-001, *The Hitchhiker ride* | what is on the preview, and the questions still open. Each takes a yes, a no or a few words |
 
-<span class="small">Most shelves are still on Christopher's computer, ready, and go up on Rhebe's yes. **WELCOME.md** in this home's `.github` is the newest page: what exists, where, and five small invitations.</span>
+<span class="small">**WELCOME.md** in this home's `.github` says what exists and where, and holds five small invitations.</span>
 
 ---
 
@@ -124,7 +124,7 @@ style: |
 
 > <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /> <path d="m9 12 2 2 4-4" /></svg> Nobody needs your password or a sign-in code: not Christopher, not a friend, not a helper. GitHub keeps people's logins and organisation names in one pool, so the login is yours to pick. You still own the place.
 
-<span class="small">Two-factor sign-in comes another day. The full procedure is **SOP-COM-001 "New to GitHub: your first hour"**: [the universal copy](https://github.com/drasticstatic/my-template/blob/main/sop-template/repo/COM/SOP-COM-001-new-to-github-your-first-hour.md), in the public template it comes from.</span>
+<span class="small">This home asks for two-factor sign-in, so GitHub has you set it up before **Join**: a second step when you sign in, with recovery codes only you keep. The full procedure is **SOP-COM-001 "New to GitHub: your first hour"**: [the universal copy](https://github.com/drasticstatic/my-template/blob/main/sop-template/repo/COM/SOP-COM-001-new-to-github-your-first-hour.md), in the public template it comes from.</span>
 
 ---
 

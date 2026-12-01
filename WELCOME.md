@@ -35,7 +35,7 @@ This is how things stand on 30 November 2026.
 |---|---|---|---|
 | <img src="profile/assets/icons/sparkles.svg" width="16" height="16" alt=""> | **The preview of the site** | <https://drasticstatic.github.io/rhebekahstar-preview/>, under Christopher's own account | a draft from one conversation. It says at the top who set it up and that it is not yet Rhebe's. Search engines are asked not to list it |
 | <img src="profile/assets/icons/globe.svg" width="16" height="16" alt=""> | **Rhebe's own address** | `rhebekahstar.github.io` | nothing is there yet. When Rhebe says so, it shows one holding page: "A ride is on its way." The whole ride goes up only when Rhebe asks |
-| <img src="profile/assets/icons/building-2.svg" width="16" height="16" alt=""> | **This home, RhebekahStar** | an organisation on GitHub, with an owner's seat kept for Rhebe | it exists. Most of its shelves are still on Christopher's computer, ready, and go up when Rhebe says yes. One is already on GitHub and private: `proposals` |
+| <img src="profile/assets/icons/building-2.svg" width="16" height="16" alt=""> | **This home, RhebekahStar** | an organisation on GitHub, with an owner's seat kept for Rhebe | it exists, and since 1 December 2026 its nine shelves are on GitHub: five public, four private |
 
 ### The shelves, one by one
 
@@ -71,8 +71,8 @@ None of these is needed. Each is here for the day Rhebe feels like it.
 ## <img src="profile/assets/icons/footprints.svg" width="24" height="24" alt=""> If Rhebe wants to step inside
 
 [Opening your gift](OPENING-YOUR-GIFT.md) is the plain page on what GitHub is and the first ten minutes. It was
-written on 23 November, before the conversation, so it speaks of empty shelves. This page is the newer one. The two decks in [`decks/`](decks/) were brought up
-to date on 30 November and say the same as this page.
+brought up to date on 1 December, as were the two decks in [`decks/`](decks/), and all three say the same as this
+page. This home asks for two-factor sign-in, and the page says where that comes.
 
 ---
 
