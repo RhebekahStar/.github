@@ -43,7 +43,7 @@ style: |
 <!--
   RhebekahStar's welcome, filled from my-template/decks-template/welcome.marp.md (2026-11-01 redesign) in the fuchsia
   family (c026d3, 701a75, a21caf, fae8ff), then read once and reworded for this home. Brought up to
-  date on 2026-11-30, now that its shelves hold first drafts, and on 2026-12-01 for two-factor sign-in. Public
+  date on 2026-11-30, now that its shelves hold first drafts, and on 2026-12-01 for two-factor sign-in and email privacy. Public
   (RhebekahStar/.github/decks). The gift itself is on its own slides, decks/opening-your-gift.marp.md; nothing here
   asks anything of anyone. Render: my-template/decks-template/README.md.
 -->
@@ -124,7 +124,7 @@ style: |
 
 > <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /> <path d="m9 12 2 2 4-4" /></svg> Nobody needs your password or a sign-in code: not Christopher, not a friend, not a helper. GitHub keeps people's logins and organisation names in one pool, so the login is yours to pick. You still own the place.
 
-<span class="small">This home asks for two-factor sign-in, so GitHub has you set it up before **Join**: a second step when you sign in, with recovery codes only you keep. The full procedure is **SOP-COM-001 "New to GitHub: your first hour"**: [the universal copy](https://github.com/drasticstatic/my-template/blob/main/sop-template/repo/COM/SOP-COM-001-new-to-github-your-first-hour.md), in the public template it comes from.</span>
+<span class="small">Before changing anything, tick the two boxes under **Settings**, **Emails** that keep your email address private. This home asks for two-factor sign-in, so GitHub has you set it up before **Join**: a second step when you sign in, with recovery codes only you keep. The full procedure is **SOP-COM-001 "New to GitHub: your first hour"**: [the universal copy](https://github.com/drasticstatic/my-template/blob/main/sop-template/repo/COM/SOP-COM-001-new-to-github-your-first-hour.md), in the public template it comes from.</span>
 
 ---
 
