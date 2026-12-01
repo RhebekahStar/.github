@@ -5,6 +5,9 @@
 **Never heard of GitHub? Start with [Opening your gift](OPENING-YOUR-GIFT.md)** ([PDF](OPENING-YOUR-GIFT.pdf)): what has been given, what to expect,
 and the first ten minutes, in plain words. Five minutes, and it asks you for nothing.
 
+**Rhebe: [the welcome](WELCOME.md)** says what is here now and where, with the preview of the site and five small
+invitations. It is a draft, written on 29 November 2026, after the first conversation.
+
 ## Who is who
 
 - **Rhebe.** This home is kept for Rhebe, with an owner's seat. What is said here in Rhebe's name is Rhebe's alone

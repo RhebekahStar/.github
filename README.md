@@ -9,7 +9,7 @@
 
 ![Holds](https://img.shields.io/badge/Holds-profile_·_decks_·_defaults-c026d3?style=flat-square)
 [![Licence](https://img.shields.io/badge/Licence-MIT_·_CC_BY--SA-701a75?style=flat-square)](./LICENSE)
-![Set up](https://img.shields.io/badge/Set_up-2026--11--23-a21caf?style=flat-square)
+![Changed](https://img.shields.io/badge/Changed-2026--11--30-a21caf?style=flat-square)
 ![For](https://img.shields.io/badge/For-Everyone_who_arrives-64748b?style=flat-square)
 
 <img src="assets/icons/map-pin.svg" width="16" height="16" alt=""> **You are here:** RhebekahStar › `.github` · public · `main` is the working branch
@@ -20,13 +20,14 @@
 
 1. <img src="assets/icons/shapes.svg" width="16" height="16" alt=""> **What this is.** The repository behind [the organisation page](https://github.com/RhebekahStar): GitHub shows [`profile/README.md`](profile/README.md) there.
 2. <img src="assets/icons/users-round.svg" width="16" height="16" alt=""> **Who it is for.** Anyone who arrives at this home on GitHub, and anyone changing the pages every repository here shares.
-3. <img src="assets/icons/footprints.svg" width="16" height="16" alt=""> **Do this first.** Rhebe? [`OPENING-YOUR-GIFT.md`](OPENING-YOUR-GIFT.md), whenever you like. Visiting? [The organisation page](https://github.com/RhebekahStar). Joined? [`ONBOARDING.md`](ONBOARDING.md).
+3. <img src="assets/icons/footprints.svg" width="16" height="16" alt=""> **Do this first.** Rhebe? [`WELCOME.md`](WELCOME.md) says what is here now, and [`OPENING-YOUR-GIFT.md`](OPENING-YOUR-GIFT.md) says what GitHub is, whenever it suits. Visiting? [The organisation page](https://github.com/RhebekahStar). Joined? [`ONBOARDING.md`](ONBOARDING.md).
 
 ## <img src="assets/icons/list-checks.svg" width="24" height="24" alt=""> What is inside
 
 | | Where | What it holds |
 |---|---|---|
 | <img src="assets/icons/user-round.svg" width="16" height="16" alt=""> | [`profile/`](profile/) | the organisation page GitHub shows, with its banner and icons |
+| <img src="assets/icons/gift.svg" width="16" height="16" alt=""> | [`WELCOME.md`](WELCOME.md) | **the welcome for Rhebe:** what exists and where, the preview of the site, and five small invitations. A draft, written on 29 November 2026 |
 | <img src="assets/icons/gift.svg" width="16" height="16" alt=""> | [`OPENING-YOUR-GIFT.md`](OPENING-YOUR-GIFT.md) | **read this one first:** what has been given, what to expect, and what it could become, in plain words, with a [PDF](OPENING-YOUR-GIFT.pdf) |
 | <img src="assets/icons/presentation.svg" width="16" height="16" alt=""> | [`decks/`](decks/) | two short decks on slides, each a PDF to open: [*Opening your gift*](decks/opening-your-gift.marp.pdf) ([source](decks/opening-your-gift.marp.md)) and the [welcome](decks/welcome.marp.pdf) in seven stops ([source](decks/welcome.marp.md)) |
 | <img src="assets/icons/footprints.svg" width="16" height="16" alt=""> | [`ONBOARDING.md`](ONBOARDING.md) | for anyone who has joined: two-factor sign-in, bringing a helper, how the work is done |
@@ -34,8 +35,21 @@
 | <img src="assets/icons/shield-check.svg" width="16" height="16" alt=""> | [`SECURITY.md`](SECURITY.md) | how to report a security problem |
 | <img src="assets/icons/tags.svg" width="16" height="16" alt=""> | [`TRADEMARKS.md`](TRADEMARKS.md), [`LICENSE`](LICENSE), [`LICENSE-CONTENT`](LICENSE-CONTENT) | code is MIT; written content is CC BY-SA 4.0; the name on the door belongs to the person it is kept for |
 
-This home holds nothing of Rhebe's yet, on purpose. These pages say a place is being kept, and the first step is a
-conversation.
+**To render a deck again** after changing its `.marp.md`, use the command in my-template's
+[`decks-template/README.md`](https://github.com/drasticstatic/my-template/blob/main/decks-template/README.md#render-it).
+From `decks/`, with Marp installed and Chrome named:
+
+```sh
+export CHROME_PATH="/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
+marp --no-stdin --html --allow-local-files welcome.marp.md -o welcome.marp.html
+marp --no-stdin --html --allow-local-files welcome.marp.md --pdf -o welcome.marp.pdf
+```
+
+Look at the PDF pages before committing, and commit the three files of a deck together. This repository has no
+render workflow, so a changed deck is rendered by hand.
+
+The first conversation has happened, and the shelves of this home now hold first drafts. Each says it is a draft.
+None of it is Rhebe's own until Rhebe says so, and nothing is public in Rhebe's name.
 
 ## <img src="assets/icons/git-pull-request.svg" width="24" height="24" alt=""> Suggest a change
 
