@@ -44,7 +44,7 @@ You don't need to know how to program to own one, or to read what's in it.
 
 ## <img src="profile/assets/icons/gift.svg" width="24" height="24" alt=""> What you have been given
 
-A home, set up by Christopher and his helpers, with the name RhebekahStar on the door. Inside are nine folders. Since
+A home, set up by Christopher and his helpers, with the name RhebekahStar on the door. Inside are ten folders. Since
 28 November most hold a first draft, and every draft is yours to keep, change or strike.
 
 | | What | In plain words |
@@ -59,6 +59,7 @@ A home, set up by Christopher and his helpers, with the name RhebekahStar on the
 | <img src="profile/assets/icons/file-check.svg" width="16" height="16" alt=""> | 7 · [`ops-standard-operating-procedures-public`](https://github.com/RhebekahStar/ops-standard-operating-procedures-public) | **Public.** The few of those steps that visitors may read |
 | <img src="profile/assets/icons/sprout.svg" width="16" height="16" alt=""> | 8 · [`proposals`](https://github.com/RhebekahStar/proposals) | **Private.** Ideas offered, never asked. "Not now" is a complete answer, and so is silence. One is offered now: RBS-P-001, *The Hitchhiker ride* |
 | <img src="profile/assets/icons/landmark.svg" width="16" height="16" alt=""> | 9 · [`legal`](https://github.com/RhebekahStar/legal) | **Private.** A place for paperwork: three draft statements and a list of questions for a New Zealand adviser. A helper wrote them, and none is advice |
+| <img src="profile/assets/icons/users.svg" width="16" height="16" alt=""> | 10 · [`.github-private`](https://github.com/RhebekahStar/.github-private) | **Private, for members.** The page members of your home see on GitHub when they are signed in, and a welcome for each member's AI helper. Visitors see the front door instead |
 | <img src="profile/assets/icons/key-round.svg" width="16" height="16" alt=""> | A second owner | a spare key, held by Christopher, so the place never depends on one person, you included |
 
 ## <img src="profile/assets/icons/map.svg" width="24" height="24" alt=""> What to expect
