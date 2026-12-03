@@ -54,8 +54,9 @@ of Rhebe, and nothing of a visitor.
 | [reading-room-public](https://github.com/RhebekahStar/reading-room-public) | the reading room's public front page, and only the pages listed for visitors (copied in by a sync, never edited by hand) |
 | [ops-standard-operating-procedures-public](https://github.com/RhebekahStar/ops-standard-operating-procedures-public) | the procedures listed for visitors (copied in by a sync, never edited by hand) |
 
-Private, for the owners: `reading-room`, `ops-standard-operating-procedures`, `proposals`, `legal`. Their names are
-public; their contents are not.
+Private, for the owners: `reading-room`, `ops-standard-operating-procedures`, `proposals`, `legal`. Private, for
+members: `.github-private`, the page members see here when they are signed in, and a welcome for each member's AI
+helper. Their names are public; their contents are not.
 
 ## <img src="https://raw.githubusercontent.com/RhebekahStar/.github/main/profile/assets/icons/shield-check.svg" width="24" height="24" alt=""> Community health
 

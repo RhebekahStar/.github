@@ -35,7 +35,7 @@ This is how things stand on 30 November 2026.
 |---|---|---|---|
 | <img src="profile/assets/icons/sparkles.svg" width="16" height="16" alt=""> | **The preview of the site** | <https://drasticstatic.github.io/rhebekahstar-preview/>, under Christopher's own account | a draft from one conversation. It says at the top who set it up and that it is not yet Rhebe's. Search engines are asked not to list it |
 | <img src="profile/assets/icons/globe.svg" width="16" height="16" alt=""> | **Rhebe's own address** | `rhebekahstar.github.io` | nothing is there yet. When Rhebe says so, it shows one holding page: "A ride is on its way." The whole ride goes up only when Rhebe asks |
-| <img src="profile/assets/icons/building-2.svg" width="16" height="16" alt=""> | **This home, RhebekahStar** | an organisation on GitHub, with an owner's seat kept for Rhebe | it exists, and since 1 December 2026 its nine shelves are on GitHub: five public, four private |
+| <img src="profile/assets/icons/building-2.svg" width="16" height="16" alt=""> | **This home, RhebekahStar** | an organisation on GitHub, with an owner's seat kept for Rhebe | it exists, and since 1 December 2026 its shelves are on GitHub: ten now, five public, five private |
 
 ### The shelves, one by one
 
@@ -48,6 +48,7 @@ This is how things stand on 30 November 2026.
 | <img src="profile/assets/icons/door-open.svg" width="16" height="16" alt=""> | `reading-room` | everything in one place. New there: how a ride goes, in plain words; the open questions; the few te reo Māori words and musical marks the site uses; how to change a word on the site | the owners, and readers Rhebe names |
 | <img src="profile/assets/icons/scroll-text.svg" width="16" height="16" alt=""> | `ops-standard-operating-procedures` | how each thing is done. New there: four drafts on how the sessions run, written down from what Rhebe said | the owners |
 | <img src="profile/assets/icons/landmark.svg" width="16" height="16" alt=""> | `legal` | three draft statements and a list of questions for a New Zealand adviser. A helper wrote them. None is advice | the owners |
+| <img src="profile/assets/icons/users.svg" width="16" height="16" alt=""> | `.github-private` | the page members see on GitHub when they are signed in, and a welcome for each member's AI helper | members |
 | <img src="profile/assets/icons/eye.svg" width="16" height="16" alt=""> | the two `-public` shelves | nothing. A page reaches them only when an owner lists it | everyone, once they are up |
 
 ## <img src="profile/assets/icons/hand-heart.svg" width="24" height="24" alt=""> Five invitations

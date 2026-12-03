@@ -49,7 +49,7 @@ An invitation lapses after a week. A lapsed one is simply sent again: one messag
 | `rhebekahstar.github.io`: the address kept for a website | `proposals`: ideas offered, never asked |
 | `brand-assets`: a shelf for a logo and pictures, and who may use them | `ops-standard-operating-procedures`: every procedure |
 | `reading-room-public`: the [visitors' front page](https://rhebekahstar.github.io/reading-room-public/) | `legal`: a place for paperwork, for the owner and counsel only |
-| `ops-standard-operating-procedures-public`: the procedures listed for visitors | |
+| `ops-standard-operating-procedures-public`: the procedures listed for visitors | `.github-private`, for members: the page members see on GitHub when they are signed in, and a welcome for each member's AI helper |
 
 The organisation's base permission is **none**: a private repository is read only by owners and the teams given it.
 Names of repositories may be public; their contents are not.
