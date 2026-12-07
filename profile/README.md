@@ -1,5 +1,5 @@
 <p align="center">
-  <img alt="RhebekahStar on GitHub: nine small stars arrive one by one and join into a single constellation, fuchsia on a dark ground. A place being kept for Rhebe. A foundation, and nothing more yet." src="https://raw.githubusercontent.com/RhebekahStar/.github/main/profile/assets/banner.svg" width="100%">
+  <img alt="RhebekahStar on GitHub: ten small stars arrive one by one and join into a single constellation, fuchsia on a dark ground. A place being kept for Rhebe. A foundation, and nothing more yet." src="https://raw.githubusercontent.com/RhebekahStar/.github/main/profile/assets/banner.svg" width="100%">
 </p>
 
 <p align="center">
