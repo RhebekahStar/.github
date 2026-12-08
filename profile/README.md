@@ -75,3 +75,8 @@ helper. Their names are public; their contents are not.
 ---
 
 <p align="center"><sub>Kept ready by the drasticstatic lab, as a gift. Rhebe is welcome to reshape this space at any time. Icons: Lucide (ISC).</sub></p>
+
+<p align="center">
+  <img alt="The first banner of RhebekahStar on GitHub, kept: twelve small stars arrive one by one and join into a single constellation, one star for each repository." src="https://raw.githubusercontent.com/RhebekahStar/.github/main/profile/assets/banner-constellation.svg" width="100%">
+</p>
+<p align="center"><sub>The first banner, kept. One star for each repository.</sub></p>
