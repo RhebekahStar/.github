@@ -65,7 +65,7 @@ A home, set up by Christopher and his helpers, with the name RhebekahStar on the
 ## <img src="profile/assets/icons/map.svg" width="24" height="24" alt=""> What to expect
 
 **What will happen**
-- <img src="profile/assets/icons/mail.svg" width="16" height="16" alt=""> An email from GitHub, inviting you to join `RhebekahStar`. It can sit in your inbox as long as you like.
+- <img src="profile/assets/icons/mail.svg" width="16" height="16" alt=""> An email from GitHub, inviting you to join `RhebekahStar`. Its link works for seven days. There is no hurry: Christopher sends it the day you would like to step inside, and a fresh one any time you ask.
 - <img src="profile/assets/icons/bell.svg" width="16" height="16" alt=""> Some more emails, when things change. You can turn these down in GitHub's settings, or ignore them.
 - <img src="profile/assets/icons/bot.svg" width="16" height="16" alt=""> You may see AI helpers named in the history, like Alfred and Littlebird. They do the typing; a person says yes to what they prepare.
 
@@ -105,8 +105,8 @@ flowchart LR
 > one pool, so no two can be the same. Pick a different login for yourself. You still own the place: an owner is
 > whoever holds a key, whatever their login is called.
 
-That's all for one day. If the email has gone stale by the time you open it (GitHub lets an invitation lapse after a
-week), nothing is lost: one message to Christopher and a fresh one is on its way.
+That's all for one day. If the email has gone stale by the time you open it (GitHub's link stops working after seven
+days), nothing is lost: one message to Christopher and a fresh one is on its way.
 
 When you have an hour, [SOP-COM-001, *New to GitHub: your first hour*](https://github.com/drasticstatic/my-template/blob/main/sop-template/repo/COM/SOP-COM-001-new-to-github-your-first-hour.md)
 goes on from here, one step at a time: two-factor sign-in, five words, and reading your room in a browser. Nothing in it
@@ -123,7 +123,7 @@ keeps this home's own copy.
 | <img src="profile/assets/icons/eye.svg" width="16" height="16" alt=""> | Can people see my email address? | Not once the two boxes in step 5 are ticked: GitHub then signs your changes with a stand-in address. Your login name can be seen, and so can a change you make on a public shelf. Your email address, your password and your sign-in codes cannot |
 | <img src="profile/assets/icons/shapes.svg" width="16" height="16" alt=""> | Why is everything a draft? | On purpose. A place should sound like the person it is for, so every page waits for your read, and nothing is said in your name. |
 | <img src="profile/assets/icons/user-round.svg" width="16" height="16" alt=""> | Do I need to learn to code? | No. Most of it is pages you read. To ask for a change, send a message to Christopher. |
-| <img src="profile/assets/icons/history.svg" width="16" height="16" alt=""> | What if I never open it? | It waits. Nothing expires because you didn't look, and nobody will mind. |
+| <img src="profile/assets/icons/history.svg" width="16" height="16" alt=""> | What if I never open it? | Nothing is lost, and nobody will mind. The link in the email stops working after seven days, and that is all. The home waits, and a fresh invitation is one message to Christopher away. |
 | <img src="profile/assets/icons/users.svg" width="16" height="16" alt=""> | What if the person who set this up disappears? | That's why there are two owners. Everything is ordinary files you can download, and anyone you choose can read them. |
 | <img src="profile/assets/icons/shield-alert.svg" width="16" height="16" alt=""> | Someone is asking for my password or a code. | The answer is no, whoever they say they are. Tell Christopher. |
 
