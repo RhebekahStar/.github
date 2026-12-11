@@ -1,5 +1,5 @@
 <p align="center">
-  <img alt="RhebekahStar on GitHub: a road at night, ten lamps coming on one by one from near to far, stars coming out above where the road ends, and first light at the horizon. A place being kept for Rhebe. A foundation, and nothing more yet." src="https://raw.githubusercontent.com/RhebekahStar/.github/main/profile/assets/banner.svg" width="100%">
+  <img alt="RhebekahStar on GitHub: a road at night, twelve lamps coming on one by one from near to far, stars coming out above where the road ends, and first light at the horizon. A place being kept for Rhebe. A foundation, and nothing more yet." src="https://raw.githubusercontent.com/RhebekahStar/.github/main/profile/assets/banner.svg" width="100%">
 </p>
 
 <p align="center">
@@ -75,3 +75,8 @@ helper. Their names are public; their contents are not.
 ---
 
 <p align="center"><sub>Kept ready by the drasticstatic lab, as a gift. Rhebe is welcome to reshape this space at any time. Icons: Lucide (ISC).</sub></p>
+
+<p align="center">
+  <img alt="The first banner of RhebekahStar on GitHub, kept: twelve small stars arrive one by one and join into a single constellation, one star for each repository." src="https://raw.githubusercontent.com/RhebekahStar/.github/main/profile/assets/banner-constellation.svg" width="100%">
+</p>
+<p align="center"><sub>The first banner, kept. One star for each repository.</sub></p>
