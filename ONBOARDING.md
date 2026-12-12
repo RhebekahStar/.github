@@ -97,6 +97,7 @@ Co-Authored-By: Alfred · ClaudeCodeCLI · Anthropic [<model>]
 - **No secrets, ever.** Never paste a password or a key into a chat or a file. The secret scan stops one that slips
   through ([The secret scan](https://github.com/drasticstatic/my-template/blob/main/walkthroughs/SECRET-SCAN.md)).
 - Asking for a change to any of these pages is still one message to Christopher (SOP-OPS-001). Nothing here is needed for that.
+- The keepers list their own work in Linear. [Joining us in Linear](JOINING-US-IN-LINEAR.md) says what is there, if you ever want to look. It asks nothing of you.
 
 ## Who to ask
 
