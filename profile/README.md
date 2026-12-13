@@ -1,6 +1,7 @@
 <p align="center">
   <img alt="RhebekahStar on GitHub: a road at night, twelve lamps coming on one by one from near to far, stars coming out above where the road ends, and first light at the horizon. A place being kept for Rhebe. A foundation, and nothing more yet." src="https://raw.githubusercontent.com/RhebekahStar/.github/main/profile/assets/banner.svg" width="100%">
 </p>
+<p align="center"><sub><a href="https://rhebekahstar.github.io/replay/">Play it again</a> · it also plays again by itself every three minutes</sub></p>
 
 <p align="center">
   <a href="https://github.com/RhebekahStar/.github/blob/main/OPENING-YOUR-GIFT.md"><img alt="Opening your gift" src="https://img.shields.io/badge/opening-your_gift-c026d3?style=flat-square"></a>
@@ -79,4 +80,4 @@ helper. Their names are public; their contents are not.
 <p align="center">
   <img alt="The first banner of RhebekahStar on GitHub, kept: twelve small stars arrive one by one and join into a single constellation, one star for each repository." src="https://raw.githubusercontent.com/RhebekahStar/.github/main/profile/assets/banner-constellation.svg" width="100%">
 </p>
-<p align="center"><sub>The first banner, kept. One star for each repository.</sub></p>
+<p align="center"><sub>The first banner, kept. One star for each repository. <a href="https://rhebekahstar.github.io/replay/">Play it again</a> · it also plays again by itself every three minutes</sub></p>
