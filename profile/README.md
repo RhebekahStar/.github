@@ -81,3 +81,5 @@ helper. Their names are public; their contents are not.
   <img alt="The first banner of RhebekahStar on GitHub, kept: twelve small stars arrive one by one and join into a single constellation, one star for each repository." src="https://raw.githubusercontent.com/RhebekahStar/.github/main/profile/assets/banner-constellation.svg" width="100%">
 </p>
 <p align="center"><sub>The first banner, kept. One star for each repository. <a href="https://rhebekahstar.github.io/replay/">Play it again</a> · it also plays again by itself every three minutes</sub></p>
+
+<p align="center"><sub><a href="https://github.com/RhebekahStar/.github/blob/main/DISCLAIMER.md">Disclaimer: offered as it is, in plain words</a></sub></p>
